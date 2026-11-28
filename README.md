@@ -1,7 +1,7 @@
 # Embedded C Programming | Learning & Practice
 
 <p align="center">
-  <strong>Building my foundation in Embedded Systems, one problem at a time.</strong>
+  <strong>Building a strong foundation in embedded systems, one problem at a time.</strong>
 </p>
 
 <p align="center">
@@ -13,23 +13,24 @@
 
 ---
 
-## About This Repository
+## 📖 About This Repository
 
-This repository documents my journey into **Embedded C Programming and Microcontroller Development**.
+This repository documents my learning and practice in **Embedded C Programming and Microcontroller Development**.
 
-I have completed the course **Microcontroller Embedded C Programming: Absolute Beginner** by Kiran Nayak (FastBit Embedded Brain Academy).
+I completed the Udemy course **Microcontroller Embedded C Programming: Absolute Beginner** by **Kiran Nayak (FastBit Embedded Brain Academy)**.
 
-Now, I'm moving beyond simply following tutorials. My focus is on strengthening my programming fundamentals through daily problem-solving, practical exercises, debugging, and hands-on experimentation.
+Beyond the course, I am strengthening my programming fundamentals through regular problem-solving, practical exercises, debugging, and hands-on experimentation.
 
-Every problem I solve is an opportunity to improve my understanding of C, memory, processors, and hardware-level programming.
+The focus is on understanding how C programming connects with memory, processors, microcontrollers, and hardware-level operations.
 
 **My philosophy: Understand the concept. Solve the problem. Write the code yourself.**
 
-## Learning Roadmap
+## 🎯 Learning Roadmap
 
 My learning journey is organized into the following areas:
 
 ### 1. Embedded C Fundamentals
+
 - C data types and variables
 - Operators and expressions
 - Control statements and loops
@@ -40,6 +41,7 @@ My learning journey is organized into the following areas:
 - Preprocessor directives
 
 ### 2. Bit Manipulation
+
 - Binary and hexadecimal representations
 - Bitwise AND, OR, XOR and NOT
 - Bit masking
@@ -48,6 +50,7 @@ My learning journey is organized into the following areas:
 - Bit fields
 
 ### 3. Memory and Embedded Concepts
+
 - Pointers and memory addresses
 - Code memory and data memory
 - Stack and memory layout
@@ -56,6 +59,7 @@ My learning journey is organized into the following areas:
 - Peripheral register access
 
 ### 4. Microcontroller Programming
+
 - Microcontroller architecture
 - Processor and peripheral concepts
 - GPIO configuration
@@ -64,6 +68,7 @@ My learning journey is organized into the following areas:
 - Hardware interfacing fundamentals
 
 ### 5. Build and Debugging
+
 - Preprocessing, compilation and linking
 - GCC compiler
 - ELF executable analysis
@@ -72,36 +77,36 @@ My learning journey is organized into the following areas:
 - Compiler optimization levels
 - Debugging and code analysis
 
-*This roadmap includes both completed course concepts and areas I intend to strengthen through practice.*
+*This roadmap includes completed course concepts as well as topics being strengthened through independent practice.*
 
 ---
 
-## Daily Problem-Solving Challenges
+## 💻 Daily Problem-Solving Challenges
 
-One of the main objectives of this repository is to develop independent problem-solving skills.
+An important objective of this repository is to develop independent programming and problem-solving skills.
 
-I follow a daily challenge routine where I receive practical programming problems based on my current knowledge.
+I follow a regular challenge routine involving practical programming problems based on my current knowledge.
 
 Each challenge is designed to:
 
 - Strengthen programming logic.
 - Improve problem-solving ability.
 - Reinforce previously learned concepts.
-- Introduce combinations of multiple concepts.
+- Combine multiple programming concepts.
 - Develop embedded programming thinking.
 - Encourage clean, structured and maintainable code.
 
 ### Challenge Rules
 
-1. I attempt every problem independently.
-2. I do not copy solutions from other sources.
-3. I focus on understanding the logic before implementation.
-4. I debug and test my own implementation.
-5. I document and commit my progress using Git.
+1. Attempt every problem independently.
+2. Avoid copying solutions from other sources.
+3. Understand the logic before implementation.
+4. Debug and test my own implementation.
+5. Document and commit progress using Git.
 
 **The objective is not just to make the program work, but to understand why it works.**
 
-## Repository Structure
+## 📂 Repository Structure
 
 ```text
 Microcontroller_Embedded_C_Programming/
@@ -117,7 +122,7 @@ Microcontroller_Embedded_C_Programming/
 
 The repository is organized around host-side programming, target-side development, online experiments and supporting assets.
 
-## Hardware & Development Environment
+## 🔧 Hardware & Development Environment
 
 | Component | Configuration |
 |---|---|
@@ -130,7 +135,7 @@ The repository is organized around host-side programming, target-side developmen
 | Compiler | ARM GCC Toolchain |
 | Version Control | Git & GitHub |
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - **C Programming:** Core language for firmware development.
 - **GCC:** Compilation and build process.
@@ -139,7 +144,7 @@ The repository is organized around host-side programming, target-side developmen
 - **GNU Binutils:** ELF inspection and disassembly.
 - **Git:** Version control and progress tracking.
 
-## Future Learning Goals
+## 📚 Future Learning Goals
 
 After establishing a strong foundation in Embedded C, I plan to explore:
 
@@ -153,13 +158,13 @@ After establishing a strong foundation in Embedded C, I plan to explore:
 - Bootloader development.
 - Embedded Linux.
 
-These are future learning goals, not claims of completed work.
+*These are future learning goals, not claims of completed implementation.*
 
 ---
 
-## Why This Repository?
+## 🧠 Why This Repository?
 
-I believe becoming a good embedded software engineer requires more than knowing programming syntax.
+Becoming a capable embedded systems developer requires more than knowing programming syntax.
 
 It requires understanding:
 
@@ -169,13 +174,12 @@ It requires understanding:
 - How to debug unexpected behavior.
 - How to write efficient and reliable firmware.
 
-This repository is my attempt to build that foundation through consistent practice.
+This repository represents my effort to build that foundation through consistent practice and experimentation.
 
-## Connect With Me
+## 🔗 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/un-animesh">GitHub</a> •
-  <a href="https://un-animesh.vercel.app">Portfolio</a>
+  <a href="https://un-animesh.vercel.app/#contact">Contact</a>
 </p>
 
 ---
@@ -183,5 +187,5 @@ This repository is my attempt to build that foundation through consistent practi
 <p align="center">
   <strong>Learn → Practice → Debug → Improve → Repeat.</strong>
   <br>
-  <em>One problem at a time. One step closer to becoming an Embedded Systems Engineer.</em>
+  <em>One problem at a time. One step closer to building reliable embedded and cyber-physical systems.</em>
 </p>
