@@ -176,7 +176,7 @@ It requires understanding:
 
 This repository represents my effort to build that foundation through consistent practice and experimentation.
 
-## 🔗 Connect With Me
+## 🔗 Contact
 
 <p align="center">
   <a href="https://un-animesh.vercel.app/#contact">Contact</a>
